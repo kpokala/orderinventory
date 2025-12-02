@@ -1,4 +1,4 @@
-package org.example.domain;
+package org.techtest.domain;
 
 import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;

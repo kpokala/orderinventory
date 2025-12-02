@@ -1,12 +1,10 @@
-package org.example.api;
-
-import static org.junit.jupiter.api.Assertions.*;
+package org.techtest.api;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import org.example.api.dto.CreateOrderRequest;
-import org.example.domain.Order;
-import org.example.domain.OrderItem;
-import org.example.service.OrderService;
+import org.techtest.api.dto.CreateOrderRequest;
+import org.techtest.domain.Order;
+import org.techtest.domain.OrderItem;
+import org.techtest.service.OrderService;
 import org.junit.jupiter.api.Test;
 import org.mockito.Mockito;
 import org.springframework.beans.factory.annotation.Autowired;

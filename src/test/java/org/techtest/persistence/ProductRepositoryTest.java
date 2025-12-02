@@ -1,8 +1,8 @@
-package org.example.persistence;
+package org.techtest.persistence;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.example.domain.Product;
+import org.techtest.domain.Product;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.orm.jpa.DataJpaTest;

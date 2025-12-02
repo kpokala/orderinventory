@@ -1,7 +1,7 @@
-package org.example.persistence;
+package org.techtest.persistence;
 
-import org.example.domain.Order;
-import org.example.domain.OrderItem;
+import org.techtest.domain.Order;
+import org.techtest.domain.OrderItem;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.orm.jpa.DataJpaTest;

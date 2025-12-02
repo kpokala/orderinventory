@@ -1,10 +1,10 @@
-package org.example.service;
+package org.techtest.service;
 
-import org.example.domain.Order;
-import org.example.domain.OrderItem;
-import org.example.domain.Product;
-import org.example.persistence.OrderRepository;
-import org.example.persistence.ProductRepository;
+import org.techtest.domain.Order;
+import org.techtest.domain.OrderItem;
+import org.techtest.domain.Product;
+import org.techtest.persistence.OrderRepository;
+import org.techtest.persistence.ProductRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.mockito.Mockito;

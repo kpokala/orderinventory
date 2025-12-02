@@ -1,9 +1,8 @@
-package org.example.domain;
+package org.techtest.domain;
 
 import jakarta.persistence.*;
 
 import com.fasterxml.jackson.annotation.JsonBackReference;
-import jakarta.persistence.*;
 
 @Entity
 @Table(name = "order_items")

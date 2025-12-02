@@ -1,6 +1,6 @@
-package org.example.persistence;
+package org.techtest.persistence;
 
-import org.example.domain.Product;
+import org.techtest.domain.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

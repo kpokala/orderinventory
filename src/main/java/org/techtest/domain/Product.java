@@ -1,7 +1,6 @@
-package org.example.domain;
+package org.techtest.domain;
 
 import jakarta.persistence.*;
-import java.math.BigDecimal;
 
 @Entity
 @Table(name = "products", uniqueConstraints = @UniqueConstraint(columnNames = "sku"))

@@ -1,7 +1,7 @@
-package org.example.service;
+package org.techtest.service;
 
-import org.example.domain.Order;
-import org.example.persistence.OrderRepository;
+import org.techtest.domain.Order;
+import org.techtest.persistence.OrderRepository;
 import org.springframework.scheduling.annotation.Async;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

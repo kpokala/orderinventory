@@ -1,4 +1,4 @@
-package org.example;
+package org.techtest;
 
 
 import org.springframework.boot.SpringApplication;

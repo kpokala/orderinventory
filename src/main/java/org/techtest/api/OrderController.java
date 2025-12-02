@@ -1,9 +1,9 @@
-package org.example.api;
+package org.techtest.api;
 
-import org.example.api.dto.CreateOrderRequest;
-import org.example.domain.Order;
-import org.example.domain.OrderItem;
-import org.example.service.OrderService;
+import org.techtest.api.dto.CreateOrderRequest;
+import org.techtest.domain.Order;
+import org.techtest.domain.OrderItem;
+import org.techtest.service.OrderService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;

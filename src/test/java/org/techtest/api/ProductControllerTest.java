@@ -1,9 +1,9 @@
-package org.example.api;
+package org.techtest.api;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import org.example.api.dto.CreateProductRequest;
-import org.example.domain.Product;
-import org.example.persistence.ProductRepository;
+import org.techtest.api.dto.CreateProductRequest;
+import org.techtest.domain.Product;
+import org.techtest.persistence.ProductRepository;
 import org.junit.jupiter.api.Test;
 import org.mockito.Mockito;
 import org.springframework.beans.factory.annotation.Autowired;
